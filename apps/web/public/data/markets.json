@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-18T20:17:04.405Z",
+  "updated": "2026-12-21T16:34:45.565Z",
   "source": "yahoo+stooq",
   "quotes": [
     {
       "symbol": "USDZAR",
       "label": "USD/ZAR",
-      "price": 17.7438,
-      "changePct": 1.66,
+      "price": 17.7235,
+      "changePct": 0.61,
       "source": "yahoo"
     },
     {
       "symbol": "J203",
       "label": "JSE Top 40",
-      "price": 108239.9,
-      "changePct": -0.41,
+      "price": 109436.22,
+      "changePct": 1.2,
       "source": "yahoo"
     },
     {
       "symbol": "NVDA",
       "label": "NVDA",
-      "price": 140.087,
-      "changePct": 9.85,
+      "price": 141.208,
+      "changePct": 14.23,
       "source": "yahoo"
     },
     {
       "symbol": "TSM",
       "label": "TSM",
-      "price": 356.375,
-      "changePct": 7.68,
+      "price": 354.54,
+      "changePct": 9.7,
       "source": "yahoo"
     },
     {
       "symbol": "ASML",
       "label": "ASML",
-      "price": 1437.215,
-      "changePct": 9.45,
+      "price": 1385.27,
+      "changePct": 8.94,
       "source": "yahoo"
     },
     {
       "symbol": "BOTZ",
       "label": "BOTZ",
-      "price": 31.08,
-      "changePct": 4.93,
+      "price": 31.525,
+      "changePct": 7.23,
       "source": "yahoo"
     }
   ]
