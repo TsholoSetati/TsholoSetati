@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T15:32:53.527Z",
+  "updated": "2027-01-01T21:56:25.254Z",
   "source": "yahoo+stooq",
   "quotes": [
     {
       "symbol": "USDZAR",
       "label": "USD/ZAR",
-      "price": 18.0255,
-      "changePct": 1.79,
+      "price": 18.0393,
+      "changePct": 1.87,
       "source": "yahoo"
     },
     {
